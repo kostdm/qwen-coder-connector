@@ -1,0 +1,47 @@
+{
+  "name": "opencode-qwen-subscription",
+  "version": "0.1.0",
+  "description": "Paid Qwen subscription OAuth connector for OpenCode 1.17.7",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kostdm/qwen-coder-connector.git"
+  },
+  "homepage": "https://github.com/kostdm/qwen-coder-connector#readme",
+  "bugs": {
+    "url": "https://github.com/kostdm/qwen-coder-connector/issues"
+  },
+  "keywords": ["opencode", "qwen", "oauth", "plugin"],
+  "publishConfig": { "access": "public" },
+  "exports": {
+    ".": "./dist/index.js",
+    "./server": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24",
+    "opencode": "=1.17.7"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "check": "npm run typecheck && npm run build && npm test",
+    "install:plugin": "npm run build && node scripts/install-plugin.mjs",
+    "test:smoke": "node scripts/smoke.mjs",
+    "verify:package": "node scripts/verify-package.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "1.17.7",
+    "@types/node": "^24.0.0",
+    "jsonc-parser": "^3.3.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

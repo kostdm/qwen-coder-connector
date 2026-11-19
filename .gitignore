@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tgz
+coverage/
+.env
+.env.*
+!.env.example
+.npmrc
+.opencode-install-*.tmp
+auth.json
+.DS_Store
+opencode.json
+opencode.jsonc
+.opencode/
+*.log
+.idea/
+.vscode/

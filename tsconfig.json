@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "module": "NodeNext", "moduleResolution": "NodeNext",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"], "strict": true,
+    "skipLibCheck": true, "types": ["node"], "outDir": "dist",
+    "declaration": true, "sourceMap": true
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}
