@@ -1,6 +1,6 @@
 # Qwen Subscription for OpenCode
 
-## Support development
+## 💸 Support development
 
 If this connector is useful to you, you can support its development with a crypto donation. Donations are optional and do not unlock features or provide Qwen subscription credits.
 
